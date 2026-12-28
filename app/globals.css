@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg: #090910;
+  --color-surface: #171326;
+  --color-primary: #8b5cf6;
+  --color-accent: #ec4899;
+  --color-muted: #a1a1aa;
+}
+
+html { color-scheme: dark; }
+body { background: var(--color-bg); color: #fff; }
+:focus-visible { outline: 2px solid var(--color-accent); outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
