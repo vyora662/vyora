@@ -4,9 +4,11 @@ import type { Content, Episode, Season } from "../types/content";
 
 export type Progress = { slug: string; ep: number; time: number; duration: number; at: number };
 export type UserAccount = { name: string; email: string; role: "viewer" | "admin" };
+export type SubtitleLang = "off" | "id" | "en" | "ko" | "ja" | "zh";
 export type PlaybackPrefs = {
   autoplay: boolean;
   captions: boolean;
+  subtitleLang: SubtitleLang;
   dataSaver: boolean;
   quality: "Auto" | "1080p" | "720p";
 };
@@ -27,6 +29,7 @@ const KEY = "vyora:v1";
 const defaultPrefs: PlaybackPrefs = {
   autoplay: true,
   captions: false,
+  subtitleLang: "off",
   dataSaver: false,
   quality: "Auto",
 };
